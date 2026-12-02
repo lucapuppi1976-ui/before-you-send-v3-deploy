@@ -645,3 +645,6 @@ details.paste-box textarea { min-height: 110px; margin-top: 8px; }
 
 /* Links inside texts (the contact address): readable on the dark background. */
 a { color: var(--primary-2); text-underline-offset: 2px; }
+
+/* AI Act, art. 50 (2/12/2026): the line under each result */
+.ai-notice { margin: 4px 0 0; }

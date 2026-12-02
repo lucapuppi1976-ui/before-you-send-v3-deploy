@@ -202,5 +202,6 @@
   "confirm.reset": "Cancellare la cronologia e le impostazioni di questo dispositivo? Non si può annullare.",
   "confirm.clearHistory": "Cancellare tutta la cronologia di questo dispositivo? Non si può annullare.",
   "confirm.deleteOne": "Cancellare questa analisi dalla cronologia?",
-  "confirm.lock": "Uscire da questo dispositivo? Per rientrare ti servirà il tuo codice."
+  "confirm.lock": "Uscire da questo dispositivo? Per rientrare ti servirà il tuo codice.",
+  "result.ai": "Testo scritto dall'intelligenza artificiale (Claude di Anthropic) a partire dal messaggio."
 }

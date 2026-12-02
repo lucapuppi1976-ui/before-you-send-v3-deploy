@@ -202,5 +202,6 @@
   "confirm.reset": "Effacer l’historique et les réglages de cet appareil ? C’est définitif.",
   "confirm.clearHistory": "Effacer tout l’historique de cet appareil ? C’est définitif.",
   "confirm.deleteOne": "Supprimer cette analyse de l’historique ?",
-  "confirm.lock": "Vous déconnecter sur cet appareil ? Pour revenir, il vous faudra votre code."
+  "confirm.lock": "Vous déconnecter sur cet appareil ? Pour revenir, il vous faudra votre code.",
+  "result.ai": "Texte rédigé par une intelligence artificielle (Claude, d'Anthropic) à partir du message."
 }
