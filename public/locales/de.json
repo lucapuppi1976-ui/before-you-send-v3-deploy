@@ -202,5 +202,8 @@
   "confirm.reset": "Verlauf und Einstellungen auf diesem Gerät löschen? Das lässt sich nicht rückgängig machen.",
   "confirm.clearHistory": "Den gesamten Verlauf auf diesem Gerät löschen? Das lässt sich nicht rückgängig machen.",
   "confirm.deleteOne": "Diese Analyse aus dem Verlauf löschen?",
-  "confirm.lock": "Auf diesem Gerät abmelden? Um wieder hineinzukommen, brauchen Sie Ihren Code."
+  "confirm.lock": "Auf diesem Gerät abmelden? Um wieder hineinzukommen, brauchen Sie Ihren Code.",
+  "withdraw.link": "Vertrag widerrufen",
+  "legal.terms": "Bedingungen",
+  "legal.privacy": "Datenschutz"
 }

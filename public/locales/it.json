@@ -202,5 +202,8 @@
   "confirm.reset": "Cancellare la cronologia e le impostazioni di questo dispositivo? Non si può annullare.",
   "confirm.clearHistory": "Cancellare tutta la cronologia di questo dispositivo? Non si può annullare.",
   "confirm.deleteOne": "Cancellare questa analisi dalla cronologia?",
-  "confirm.lock": "Uscire da questo dispositivo? Per rientrare ti servirà il tuo codice."
+  "confirm.lock": "Uscire da questo dispositivo? Per rientrare ti servirà il tuo codice.",
+  "withdraw.link": "Recedere dal contratto qui",
+  "legal.terms": "Condizioni",
+  "legal.privacy": "Privacy"
 }

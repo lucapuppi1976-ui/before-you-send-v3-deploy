@@ -645,3 +645,7 @@ details.paste-box textarea { min-height: 110px; margin-top: 8px; }
 
 /* Links inside texts (the contact address): readable on the dark background. */
 a { color: var(--primary-2); text-underline-offset: 2px; }
+
+/* «Recedere dal contratto qui», Condizioni, Privacy (2/12/2026) */
+.legal-links { text-align: center; margin: 6px 0 0; }
+.legal-links a { color: inherit; }

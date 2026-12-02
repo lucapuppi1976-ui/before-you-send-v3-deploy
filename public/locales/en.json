@@ -202,5 +202,8 @@
   "confirm.reset": "Delete the history and settings on this device? This can't be undone.",
   "confirm.clearHistory": "Delete all the history on this device? This can't be undone.",
   "confirm.deleteOne": "Delete this analysis from the history?",
-  "confirm.lock": "Sign out on this device? You'll need your code to get back in."
+  "confirm.lock": "Sign out on this device? You'll need your code to get back in.",
+  "withdraw.link": "Withdraw from contract here",
+  "legal.terms": "Terms",
+  "legal.privacy": "Privacy"
 }

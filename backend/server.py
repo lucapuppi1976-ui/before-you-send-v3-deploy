@@ -12,13 +12,13 @@ from typing import Annotated, Any, Callable, Literal, Mapping, Optional
 
 from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, TypeAdapter, ValidationError
 from starlette.responses import Response
 from starlette.types import Scope
 
-from . import transcription
+from . import recesso_paddle, transcription
 from .analysis import (
     AnalysisBusy,
     AnalysisError,
@@ -273,6 +273,13 @@ def create_app(settings: Optional[Settings] = None, *, public_dir: Path = PUBLIC
         return JSONResponse({"detail": detail}, status_code=422)
 
     # --- public and access endpoints ---------------------------------------------------
+
+    @app.get("/recesso", include_in_schema=False)
+    def pagina_recesso(request: Request, lang: Optional[str] = None) -> HTMLResponse:
+        """«Recedere dal contratto qui» (2/12/2026): the seller is Paddle, and this page says how to reach its
+        withdrawal button (recesso_paddle.py), in the language of the app."""
+        scelta = recesso_paddle.lingua(lang, request.headers.get("accept-language"), predefinita=canonical_lang(None))
+        return HTMLResponse(recesso_paddle.pagina(scelta, "Before You Send"), headers={"Cache-Control": "no-store"})
 
     @app.get("/api/health")
     def health() -> dict[str, Any]:

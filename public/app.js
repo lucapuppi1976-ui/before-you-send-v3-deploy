@@ -389,9 +389,26 @@ function t(key, vars = {}) {
   return out;
 }
 
+// The conditions and the privacy policy of this app on bb1studio.com, and «Recedere dal contratto qui»
+// (2/12/2026): the seller is Paddle, and /recesso (backend/recesso_paddle.py) says how to reach its withdrawal button.
+const LEGAL_SITE = 'https://bb1studio.com/';
+const LEGAL_PATHS = {
+  es: ['condiciones', 'privacidad'], en: ['en/terms', 'en/privacy'], it: ['it/condizioni', 'it/privacy'],
+  fr: ['fr/conditions', 'fr/confidentialite'], de: ['de/bedingungen', 'de/datenschutz'],
+  ru: ['ru/usloviya', 'ru/konfidentsialnost'],
+};
+function setLegalLinks(lang) {
+  const [terms, privacy] = LEGAL_PATHS[lang] || LEGAL_PATHS.en;
+  document.querySelectorAll('[data-legal]').forEach((link) => {
+    link.href = `${LEGAL_SITE}${link.dataset.legal === 'terms' ? terms : privacy}/before-you-send/`;
+  });
+  document.querySelectorAll('[data-recesso]').forEach((link) => { link.href = `recesso?lang=${lang}`; });
+}
+
 function applyTranslations() {
   document.documentElement.lang = currentLang;
   document.title = t('app.title');
+  setLegalLinks(currentLang);
   $$('[data-i18n]').forEach((el) => {
     const key = el.dataset.i18n;
     let vars = {};

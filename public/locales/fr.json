@@ -202,5 +202,8 @@
   "confirm.reset": "Effacer l’historique et les réglages de cet appareil ? C’est définitif.",
   "confirm.clearHistory": "Effacer tout l’historique de cet appareil ? C’est définitif.",
   "confirm.deleteOne": "Supprimer cette analyse de l’historique ?",
-  "confirm.lock": "Vous déconnecter sur cet appareil ? Pour revenir, il vous faudra votre code."
+  "confirm.lock": "Vous déconnecter sur cet appareil ? Pour revenir, il vous faudra votre code.",
+  "withdraw.link": "Renoncer au contrat ici",
+  "legal.terms": "Conditions",
+  "legal.privacy": "Confidentialité"
 }
