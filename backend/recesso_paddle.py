@@ -25,8 +25,8 @@ T: dict[str, dict[str, str]] = {
         "passo_email": "Apri l'email di Paddle con la ricevuta del tuo acquisto e tocca «Manage transaction».",
         "passo_sito": "Oppure vai su {paddle_net}, tocca «Look up my purchase» e scrivi l'email con cui hai pagato: "
                       "Paddle ritrova i tuoi acquisti.",
-        "pulsante": "Lì trovi il pulsante «Request withdrawal» per recedere, nei 14 giorni dall'acquisto, per gli acquisti "
-                    "che lo prevedono. Le regole sono nella {politica} di Paddle.",
+        "pulsante": "Lì trovi il pulsante per recedere (per esempio «Request withdrawal»), nei 14 giorni dall'acquisto, "
+                    "per gli acquisti che lo prevedono. Le regole sono nella {politica} di Paddle.",
         "politica": "politica dei rimborsi",
         "aiuto": "Non trovi l'email o qualcosa non va? {scrivici}: ti aiutiamo.",
         "scrivici": "Scrivici",
@@ -39,8 +39,8 @@ T: dict[str, dict[str, str]] = {
         "passo_email": "Abre el correo de Paddle con el recibo de tu compra y toca «Manage transaction».",
         "passo_sito": "O entra en {paddle_net}, toca «Look up my purchase» y escribe el correo con el que pagaste: "
                       "Paddle encuentra tus compras.",
-        "pulsante": "Ahí está el botón «Request withdrawal» para desistir, durante los 14 días desde la compra, en las "
-                    "compras que lo permiten. Las reglas están en la {politica} de Paddle.",
+        "pulsante": "Ahí está el botón para desistir (por ejemplo, «Request withdrawal»), durante los 14 días desde la "
+                    "compra, en las compras que lo permiten. Las reglas están en la {politica} de Paddle.",
         "politica": "política de reembolsos",
         "aiuto": "¿No encuentras el correo o algo no va? {scrivici}: te ayudamos.",
         "scrivici": "Escríbenos",
@@ -53,9 +53,9 @@ T: dict[str, dict[str, str]] = {
         "passo_email": "Ouvrez l'e-mail de Paddle contenant le reçu de votre achat et touchez « Manage transaction ».",
         "passo_sito": "Ou allez sur {paddle_net}, touchez « Look up my purchase » et saisissez l'adresse e-mail avec "
                       "laquelle vous avez payé : Paddle retrouve vos achats.",
-        "pulsante": "Vous y trouvez le bouton « Request withdrawal » pour vous rétracter, pendant les 14 jours suivant "
-                    "l'achat, pour les achats qui ouvrent droit à la rétractation. Les règles figurent dans la {politica} "
-                    "de Paddle.",
+        "pulsante": "Vous y trouvez le bouton pour vous rétracter (par exemple « Request withdrawal »), pendant les 14 "
+                    "jours suivant l'achat, pour les achats qui ouvrent droit à la rétractation. Les règles figurent dans "
+                    "la {politica} de Paddle.",
         "politica": "politique de remboursement",
         "aiuto": "Vous ne trouvez pas l'e-mail ou quelque chose ne va pas ? {scrivici} : nous vous aidons.",
         "scrivici": "Écrivez-nous",
@@ -68,8 +68,9 @@ T: dict[str, dict[str, str]] = {
         "passo_email": "Open Paddle's e-mail with the receipt of your purchase and tap “Manage transaction”.",
         "passo_sito": "Or go to {paddle_net}, tap “Look up my purchase” and enter the e-mail address you paid with: "
                       "Paddle finds your purchases.",
-        "pulsante": "There you find the “Request withdrawal” button, for 14 days after the purchase, for the purchases that "
-                    "allow it. The rules are in Paddle's {politica}. In the UK, use “Request refund” on paddle.net.",
+        "pulsante": "There you find the button to withdraw (for example “Request withdrawal”), for 14 days after the "
+                    "purchase, for the purchases that allow it. The rules are in Paddle's {politica}. In the UK, use "
+                    "“Request refund” on paddle.net.",
         "politica": "refund policy",
         "aiuto": "Can't find the e-mail, or something is wrong? {scrivici}: we will help.",
         "scrivici": "Write to us",
@@ -83,8 +84,9 @@ T: dict[str, dict[str, str]] = {
                        "transaction“.",
         "passo_sito": "Oder gehen Sie auf {paddle_net}, tippen Sie auf „Look up my purchase“ und geben Sie die "
                       "E-Mail-Adresse ein, mit der Sie bezahlt haben: Paddle findet Ihre Käufe.",
-        "pulsante": "Dort finden Sie die Schaltfläche „Request withdrawal“ für den Widerruf, 14 Tage lang nach dem Kauf, "
-                    "bei den Käufen, für die er vorgesehen ist. Die Regeln stehen in der {politica} von Paddle.",
+        "pulsante": "Dort finden Sie die Schaltfläche für den Widerruf (zum Beispiel „Request withdrawal“), 14 Tage lang "
+                    "nach dem Kauf, bei den Käufen, für die er vorgesehen ist. Die Regeln stehen in der {politica} von "
+                    "Paddle.",
         "politica": "Erstattungsrichtlinie",
         "aiuto": "Sie finden die E-Mail nicht oder etwas stimmt nicht? {scrivici}: Wir helfen Ihnen.",
         "scrivici": "Schreiben Sie uns",
@@ -97,8 +99,8 @@ T: dict[str, dict[str, str]] = {
         "passo_email": "Откройте письмо Paddle с чеком о покупке и нажмите «Manage transaction».",
         "passo_sito": "Или зайдите на {paddle_net}, нажмите «Look up my purchase» и введите адрес почты, с которого вы "
                       "платили: Paddle найдёт ваши покупки.",
-        "pulsante": "Там есть кнопка «Request withdrawal» для отказа от договора — в течение 14 дней после покупки, для "
-                    "покупок, где он предусмотрен. Правила — в {politica} Paddle.",
+        "pulsante": "Там есть кнопка отказа от договора (например, «Request withdrawal») — в течение 14 дней после "
+                    "покупки, для покупок, где он предусмотрен. Правила — в {politica} Paddle.",
         "politica": "политике возвратов",
         "aiuto": "Не можете найти письмо или что-то не так? {scrivici}: мы поможем.",
         "scrivici": "Напишите нам",
