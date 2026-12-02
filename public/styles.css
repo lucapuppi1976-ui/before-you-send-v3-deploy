@@ -649,3 +649,6 @@ a { color: var(--primary-2); text-underline-offset: 2px; }
 /* «Recedere dal contratto qui», Condizioni, Privacy (2/12/2026) */
 .legal-links { text-align: center; margin: 6px 0 0; }
 .legal-links a { color: inherit; }
+
+/* AI Act, art. 50 (2/12/2026): the line under each result */
+.ai-notice { margin: 4px 0 0; }

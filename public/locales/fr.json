@@ -205,5 +205,6 @@
   "confirm.lock": "Vous déconnecter sur cet appareil ? Pour revenir, il vous faudra votre code.",
   "withdraw.link": "Renoncer au contrat ici",
   "legal.terms": "Conditions",
-  "legal.privacy": "Confidentialité"
+  "legal.privacy": "Confidentialité",
+  "result.ai": "Texte rédigé par une intelligence artificielle (Claude, d'Anthropic) à partir du message."
 }

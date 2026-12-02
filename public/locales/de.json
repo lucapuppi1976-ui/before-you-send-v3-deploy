@@ -205,5 +205,6 @@
   "confirm.lock": "Auf diesem Gerät abmelden? Um wieder hineinzukommen, brauchen Sie Ihren Code.",
   "withdraw.link": "Vertrag widerrufen",
   "legal.terms": "Bedingungen",
-  "legal.privacy": "Datenschutz"
+  "legal.privacy": "Datenschutz",
+  "result.ai": "Text von künstlicher Intelligenz (Claude von Anthropic) aus der Nachricht geschrieben."
 }

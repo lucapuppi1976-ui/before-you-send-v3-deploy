@@ -1408,6 +1408,8 @@ function renderDecodeResult(result, source, text, { fresh = false } = {}) {
       <button class="ghost" id="shareDecodeBtn">${escapeHTML(t('results.share'))}</button>
     </section>
     ${result.example ? '' : `<button class="ghost again-btn" data-continue>${escapeHTML(t('results.continue'))}</button>`}
+    <!-- AI Act, art. 50: the explanation and the replies are written by AI -->
+    <p class="caption ai-notice">${escapeHTML(t('result.ai'))}</p>
     <button class="primary again-btn" data-again="decode">${escapeHTML(t('results.againDecode'))}</button>`;
   target.querySelector('[data-continue]')?.addEventListener('click', () => continueConversation(result));
   showReplies(result, replyLanguage(result));
@@ -1584,6 +1586,8 @@ function renderSendResult(result, text, { fresh = false } = {}) {
       <div class="reply-grid">${versions.map((key, i) => copyCard(displayLabel(key), result.rewrites[key], i, result.rewrite_translations?.[key])).join('')}</div>
       <button class="ghost" id="shareSendBtn">${escapeHTML(t('results.share'))}</button>
     </section>
+    <!-- AI Act, art. 50: the check and the rewrites are written by AI -->
+    <p class="caption ai-notice">${escapeHTML(t('result.ai'))}</p>
     <button class="primary again-btn" data-again="send">${escapeHTML(t('results.againSend'))}</button>`;
   bindCopyButtons(target, versions.map((key) => result.rewrites[key]));
   $('#shareSendBtn')?.addEventListener('click', () => {

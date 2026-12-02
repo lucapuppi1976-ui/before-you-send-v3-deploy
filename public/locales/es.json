@@ -205,5 +205,6 @@
   "confirm.lock": "¿Cerrar sesión en este dispositivo? Para volver a entrar necesitarás tu código.",
   "withdraw.link": "Desistir del contrato aquí",
   "legal.terms": "Condiciones",
-  "legal.privacy": "Privacidad"
+  "legal.privacy": "Privacidad",
+  "result.ai": "Texto escrito por inteligencia artificial (Claude, de Anthropic) a partir del mensaje."
 }

@@ -205,5 +205,6 @@
   "confirm.lock": "Sign out on this device? You'll need your code to get back in.",
   "withdraw.link": "Withdraw from contract here",
   "legal.terms": "Terms",
-  "legal.privacy": "Privacy"
+  "legal.privacy": "Privacy",
+  "result.ai": "Text written by artificial intelligence (Anthropic's Claude) from the message."
 }
