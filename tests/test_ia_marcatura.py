@@ -31,7 +31,10 @@ def test_la_riga_in_ogni_lingua_dell_app():
 
 def test_la_pagina_lo_dice_a_persone_e_programmi():
     html = (PUBLIC / "index.html").read_text(encoding="utf-8")
-    assert 'data-i18n="result.ai"' in html or "t('result.ai')" in APP_JS
+    # The line people read: with the app's own translation attribute (Busta Giusta: data-t; the others: data-i18n),
+    # or written by the code that draws the result (Before You Send).
+    attributo = "data-t" if html.count('data-t="') > html.count('data-i18n="') else "data-i18n"
+    assert f'{attributo}="result.ai"' in html or "${escapeHTML(t('result.ai'))}" in APP_JS
     assert '<meta name="ai-generated-content"' in html
     assert 'data-ai-generated="true"' in html and f'data-digital-source-type="{IPTC}"' in html
 
