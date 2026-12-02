@@ -24,6 +24,9 @@ def test_la_pagina_in_ogni_lingua(make_client):
         assert r.headers["content-type"].startswith("text/html")
         assert f'<html lang="{lang}">' in r.text and t["titolo"] in html and "Paddle" in html
         assert t["passo_email"] in html and "Manage transaction" in html
+        # Paddle's own buttons, in English in every language (Refund Policy 3.1.1; paddle.net, read on 2/12/2026).
+        assert "Look up my purchase" in html and "Request withdrawal" in html
+        assert ("Request refund" in html) == (lang == "en")  # the UK: no withdrawal button, «Request refund» (3.1.2)
         assert 'href="https://paddle.net/"' in r.text and f'href="{recesso_paddle.POLITICA_PADDLE}"' in r.text
         assert "mailto:hola@bb1studio.com?subject=" in r.text and '<a href="/">' in r.text
         corpo = r.text.split("</style>", 1)[1]
