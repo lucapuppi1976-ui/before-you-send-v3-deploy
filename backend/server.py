@@ -110,6 +110,11 @@ class AdminCodePayload(BaseModel):
     days: Optional[int] = Field(default=None, ge=1, le=3650)
 
 
+# Characters no Windows file name can hold (":" would also open an alternate data stream): a path with one of them is
+# never one of our files, so it is a 404 at once instead of an OSError from os.stat, which would be a 500.
+NOT_A_FILE_NAME = frozenset('<>:"|?*') | frozenset(chr(code) for code in range(32))
+
+
 class PublicFiles(StaticFiles):
     """Files from public/ only; dotfiles are never served."""
 
@@ -117,7 +122,13 @@ class PublicFiles(StaticFiles):
         parts = [part for part in path.replace("\\", "/").split("/") if part not in ("", ".")]
         if any(part.startswith(".") for part in parts):
             raise HTTPException(status_code=404)
-        response = await super().get_response(path, scope)
+        if any(char in NOT_A_FILE_NAME for part in parts for char in part):
+            raise HTTPException(status_code=404)
+        try:
+            response = await super().get_response(path, scope)
+        except (OSError, ValueError):
+            # Any other name the file system refuses is not one of our files either: a 404, never a 500.
+            raise HTTPException(status_code=404) from None
         if "cache-control" not in response.headers:
             # Icons and demo media rarely change; app code and locales are revalidated on every load.
             response.headers["Cache-Control"] = "public, max-age=86400" if parts[:1] == ["assets"] else "no-cache"
